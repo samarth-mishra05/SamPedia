@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+html, body, #root { height: 100%; }
+body { margin: 0; background: #000; color: #f2f2f3; }
+
+.bg-black-gradient {
+  background: linear-gradient(160deg, #000000 0%, #0b0b0d 45%, #18191c 100%);
+}
+
+a:focus-visible, button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+/* typing indicator */
+.typing-dot {
+  display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  background: #fff; box-shadow: 0 0 10px #fff;
+  animation: dot-pulse 1.2s ease-in-out infinite;
+}
+@keyframes dot-pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+
+/* markdown inside bot messages (Tailwind resets list styles) */
+.md p { margin: 0 0 0.6em; }
+.md p:last-child { margin-bottom: 0; }
+.md ul { list-style: disc; padding-left: 1.25rem; margin: 0 0 0.6em; }
+.md ol { list-style: decimal; padding-left: 1.25rem; margin: 0 0 0.6em; }
+.md li { margin: 0.15em 0; }
+.md strong { font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  .typing-dot { animation: none; }
+}

@@ -1,0 +1,127 @@
+{
+    "basics": {
+        "name": "Samarth Mishra",
+        "location": "Vadodara, Gujarat, India",
+        "summary" : "B.Tech in Computer Science and Engineering (Big Data Analytics) at Parul University with CGPA 8.56. Interested in Data Science and AI",
+        "contact" : {
+            "email": "samarth.mishra2110@gmail.com",
+            "linkedin":"https://www.linkedin.com/in/samarthmishra35/",
+            "github":"https://github.com/samarth-mishra05"
+        }
+    },
+    "education": [
+        {
+            "institution": "Parul University",
+            "degree": "B.Tech in Computer Science and Engineering (Big Data Analytics)",
+            "cgpa": 8.56,
+            "years":"2023-2027"
+        }
+    ],
+    "skills": [
+        "Power BI", "DAX", "Power Query", "Microsoft Excel", "VLOOKUP", "XLOOKUP", "Google Sheets", "EDA", "Statistical Analysis", "Hypothesis Testing", "Data Cleaning", "Feature Engineering", "Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Scikit-learn", "SQL", "PostgreSQL", "MySQL", "SQL Server", "ETL/ELT Pipelines", "Data Warehousing", "Data Modeling", "Star Schema", "Medallion Architecture", "AWS (Fundamentals)", "Jupyter Notebook", "VS Code", "Git", "GitHub"
+    ],
+    "experience": [
+    {
+      "role": "Android App Developer Intern",
+      "company": "Mynimalistic",
+      "location": "Bhubaneswar (Remote)",
+      "start_date": "Dec 2024",
+      "end_date": "Mar 2025",
+      "responsibilities": [
+        "Built the membership-plans screen of a client's fitness app in Flutter, presenting plan options and details in a card layout.",
+        "Implemented the plan-selection flow through to Razorpay payment checkout."
+      ]
+    }
+  ],
+   "leadership": [
+    {
+      "role": "App Development Lead",
+      "organization": "Google Developer Student Club, Parul University",
+      "start_date": "Jan 2025",
+      "end_date": "Jul 2025",
+      "responsibilities": [
+        "Led a 5-member team in planning, task allocation and delivery of student technology projects; coordinated progress updates and resolved blockers.",
+        "Mentored junior members through technical guidance and knowledge-sharing sessions."
+      ]
+    }
+  ],
+   "projects": [
+    {
+      "name": "HR Attrition & Employee Retention Analytics System",
+      "github": "https://github.com/samarth-mishra05/HR-Attrition-Analytics-System",
+      "technologies": [
+        "Python",
+        "SQL Server",
+        "Excel",
+        "Power BI",
+        "Statistical Analysis"
+      ],
+      "responsibilities": [
+        "Tested 5 attrition hypotheses on 1,470 employee records using Python (SciPy) and SQL Server, confirming overtime, department, income, tenure and satisfaction as significantly associated with attrition.",
+        "Pinpointed where attrition concentrates using SQL Server and Excel pivots: low-pay staff (27% of headcount) made up 48% of leavers, and overtime staff left at 2.9x the rate of others (30.5% vs 10.4%).",
+        "Built a rule-based risk score and Power BI and Excel dashboards using Python, separating High-Risk employees (49.5% attrition) from Low-Risk (7.4%) to prioritize retention outreach and recommend pay, workload and onboarding changes."
+      ]
+    },
+    {
+      "name": "End-to-End Sales Data Platform",
+      "github": "https://github.com/samarth-mishra05/sql-data-warehouse-project",
+      "technologies": [
+        "PostgreSQL",
+        "Python",
+        "ETL",
+        "Medallion Architecture",
+        "Star Schema",
+        "Power BI"
+      ],
+      "responsibilities": [
+        "Consolidated 6 CRM and ERP source files (60,398 sales lines) into a star-schema warehouse using PostgreSQL and a Bronze–Silver–Gold pipeline for single-source revenue, product and customer reporting.",
+        "Automated loading and cleansing using Python (psycopg2) and SQL window functions, with 19 data-quality checks covering nulls, duplicates, invalid dates and referential integrity.",
+        "Delivered a Power BI dashboard using SQL views, tracking total revenue (29.4M), 27.7K orders, and repeat-customer and product performance."
+      ]
+    }
+  ],
+    "certifications": [
+    {
+      "name": "Complete Data Analyst Bootcamp",
+      "provider": "Udemy",
+      "year": 2026,
+      "skills_covered": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "ETL",
+        "EDA",
+        "Statistics"
+      ]
+    },
+    {
+      "name": "Introduction to Internet of Things",
+      "provider": "NPTEL",
+      "institution": "IIT Kharagpur",
+      "duration": "Jul–Oct 2026",
+      "achievement": "Elite + Silver",
+      "score": "81%"
+    }
+  ],
+    "languages": [
+        {
+        "language": "English",
+        "fluency": "Full Professional Proficiency"
+        },
+        {
+        "language": "Hindi",
+        "fluency": "Native"
+        }
+    ],
+    "preferences": {
+        "roles": [
+            "Data Analyst",
+            "Business Analyst",
+            "Data Scientist",
+            "Machine Learning Engineer",
+            "AI Engineer"
+          ],
+        "job_type": ["Full-time","Internship"],
+        "location": "Open to all"
+    }
+}
