@@ -106,7 +106,7 @@ Assistant: Samarth's email is <email from PROFILE>.
 """
 
 def chat():
-    print("Welcome to SamPedia, Samarth's portfoilio assistant !!")
+    print("Welcome to SamPedia, Samarth's portfolio assistant !!")
 
     messages=[{
         "role":"system",

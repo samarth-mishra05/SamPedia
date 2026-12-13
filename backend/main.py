@@ -15,7 +15,10 @@ from sampedia import client, MODEL, SYSTEM_PROMPT
 logging.basicConfig(level=logging.INFO)
 app = FastAPI(title="SamPedia API")
 
-origins = os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",")
+origins = os.getenv(
+    "ALLOWED_ORIGINS", 
+    "http://localhost:5173"
+).split(",")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,

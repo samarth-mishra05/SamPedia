@@ -6,6 +6,7 @@ export async function streamChat({
   sessionId,
   onToken,
   onSession,
+  signal,
 }) {
   const response = await fetch(`${API_URL}/chat`, {
     method: 'POST',
@@ -16,6 +17,7 @@ export async function streamChat({
       message,
       session_id: sessionId,
     }),
+    signal,
   })
 
   if (!response.ok) {
