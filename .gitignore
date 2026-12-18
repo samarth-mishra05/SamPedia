@@ -31,3 +31,9 @@ Thumbs.db
 
 # Deployment
 .vercel/
+
+# Generated evaluation results
+evaluation/results.json
+evaluation/judgments.json
+evaluation/judgments_pilot.json
+evaluation/metrics.json
