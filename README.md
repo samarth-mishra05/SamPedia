@@ -1,4 +1,3 @@
-
 # SamPedia — AI-Powered Portfolio Assistant
 
 SamPedia is a full-stack, LLM-powered portfolio assistant designed for recruiters and hiring managers to interactively explore my education, technical skills, projects, certifications, and professional experience.
@@ -8,6 +7,20 @@ The application generates profile-grounded responses using GPT-OSS-120B through 
 **[Live Demo](https://sampedia-smoky.vercel.app/)** | **[Evaluation Report](evaluation/reports/baseline_report.md)**
 
 ---
+
+## Application Preview
+
+### Landing Page
+
+![SamPedia Landing Page](docs/images/landing.png)
+
+### Chat Interface
+
+![SamPedia Chat Interface](docs/images/chat.png)
+
+### Live Demonstration
+
+![SamPedia Live Demo](docs/images/demo.gif)
 
 ## Key Features
 
@@ -41,29 +54,50 @@ The application generates profile-grounded responses using GPT-OSS-120B through 
 ## System Architecture
 
 ```mermaid
-flowchart TD
-    A[Recruiter / User] --> B[React Frontend - Vercel]
-    B -->|HTTP Request| C[FastAPI Backend - Render]
-    D[Structured Profile JSON] --> C
-    E[Session History] <--> C
-    C -->|System Prompt and Messages| F[Groq API]
-    F --> G[GPT-OSS-120B]
-    G -->|Generated Tokens| F
-    F --> C
-    C -->|SSE Streaming| B
-    B --> A
+flowchart TB
+    U(["Recruiter / User"])
+    F["React Frontend - Vercel"]
+
+    subgraph BE["Backend Layer - Render"]
+        direction LR
+        P[("Profile JSON")] --> A["FastAPI Backend"]
+        A <--> S[("Session History")]
+    end
+
+    subgraph AI["AI Inference Layer - Groq Cloud"]
+        direction LR
+        G["Groq API"] <--> M["GPT-OSS-120B"]
+    end
+
+    U <--> F
+    F <-->|HTTP Request / SSE Response| BE
+    BE <-->|Prompt / Streamed Tokens| AI
+
+    classDef user fill:#1E293B,stroke:#94A3B8,color:#FFFFFF;
+    classDef frontend fill:#172554,stroke:#60A5FA,color:#FFFFFF;
+    classDef backend fill:#2E1065,stroke:#A78BFA,color:#FFFFFF;
+    classDef storage fill:#064E3B,stroke:#34D399,color:#FFFFFF;
+    classDef model fill:#431407,stroke:#FB923C,color:#FFFFFF;
+
+    class U user;
+    class F frontend;
+    class A backend;
+    class P,S storage;
+    class G,M model;
+style BE fill:#201833,stroke:#8B5CF6,stroke-width:1.5px,color:#C4B5FD
+style AI fill:#291B14,stroke:#FB923C,stroke-width:1.5px,color:#FDBA74
 ```
 
 ### Application Workflow
 
 1. The user submits a question through the React interface.
-2. FastAPI validates the request and retrieves the conversation session.
-3. The backend combines structured profile information, conversation history, and the user query.
-4. Groq processes the request using GPT-OSS-120B.
-5. Generated tokens are streamed back to the browser using SSE.
-6. The frontend progressively renders the response.
+3. FastAPI validates the request and retrieves the conversation session.
+4. The backend combines profile data, conversation history, and the user query.
+5. Groq processes the request using GPT-OSS-120B.
+6. Generated tokens are streamed to the browser using SSE.
+7. The frontend progressively renders the response.
 
-The Groq API key remains on the backend and is never exposed to the frontend.
+The Groq API key remains securely on the backend.
 
 ---
 
@@ -100,6 +134,8 @@ flowchart LR
 ```
 
 ### Baseline Evaluation Results
+
+![SamPedia Baseline Evaluation](docs/images/evaluation.png)
 
 | Metric                          |        Result |
 | ------------------------------- | ------------: |
